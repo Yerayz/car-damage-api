@@ -4,3 +4,4 @@ python-multipart
 ultralytics
 huggingface_hub
 pillow
+streamlit
